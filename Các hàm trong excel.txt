@@ -1,0 +1,27 @@
+1. Hàm tính tổng:
+	 = SUM(A1:C5)		-> Tính tổng các ô từ A1 đến C5
+
+2. Hàm đếm:
+	= COUNT(B2: F10)	-> Đếm xem có bao nhiêu ô có dữ liệu
+
+3. Hàm tìm ô có giá trị lớn nhất:
+	= MAX(Địa chỉ ô)
+
+4. Hàm tìm ô có giá trị nhỏ nhất:
+	= MIN(Địa chỉ ô)
+
+5. Hàm tính trung bình:
+	= AVERAGE(Địa chỉ ô)
+
+6. Hàm IF:
+	= IF(Điều_kiện, GT1, GT2)
+	Nếu Điều_kiện đúng thì sẽ trả về GT1, nếu điều kiện sai thì trả
+	về GT2
+	Có thể lồng nhiều IF vào nhau (GT2 có thể thay bởi 1 IF khác)
+
+=if(L5>=9,"Xuất sắc",if(L5>=9,"Giỏi",if(L5>=6.5,"Khá",if(L5>=5,"Trung bình",if(L5>=3.5,"Yếu","Kém")))))
+
+7. Hàm Xếp hạng:
+	= RANK(Địa_chỉ_ô, Vùng_tham_chiếu, Thứ_tự_sắp_xếp)
+	-> Vùng_tham_chiếu phải để giá trị tuyệt đối.
+
